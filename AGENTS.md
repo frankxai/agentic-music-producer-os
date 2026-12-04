@@ -14,7 +14,7 @@ This repository is both:
 - Never add `.env`, auth, browser cookies, memories, sessions, logs, generated runs, or other user state.
 - Every `skills/<name>/SKILL.md` frontmatter `name` must exactly match its directory.
 - Suno prompts must describe musical attributes rather than named artists or cloned voices.
-- Browser generation must use capture ÔåÆ element index ÔåÆ verify; never store coordinates or credentials.
+- Browser generation must use capture → element index → verify; never store coordinates or credentials.
 - One explicit generation request authorizes one Suno Create action by default; publishing and additional credit spend are separate decisions.
 - Keep the default Telegram gateway as the only running gateway for the shared bot.
 - Do not commit or push unless the operator explicitly asks.
