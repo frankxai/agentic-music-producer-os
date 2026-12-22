@@ -1,0 +1,12 @@
+@title Starlight signature C
+@composer composed by code from an identity brief
+@kind sonic-signature-full
+@key B major
+@time 14/16
+@tempo 106
+@thesis precise lead; major mode from B4; rise contour
+@motif C#5 D#5 F#5 B5
+@form one gesture
+
+[mallet]
+1 P: C#5ev84 D#5ev84 F#5ev84 B5hv84

@@ -310,23 +310,18 @@ def validate_score(score: Score) -> list[str]:
 
 
 def key_fifths(key: str) -> tuple[int, str]:
-    table = {
-        "c major": (0, "major"),
-        "a minor": (0, "minor"),
-        "g major": (1, "major"),
-        "e minor": (1, "minor"),
-        "d major": (2, "major"),
-        "b minor": (2, "minor"),
-        "a major": (3, "major"),
-        "f# minor": (3, "minor"),
-        "f major": (-1, "major"),
-        "d minor": (-1, "minor"),
-        "bb major": (-2, "major"),
-        "g minor": (-2, "minor"),
-        "eb major": (-3, "major"),
-        "c minor": (-3, "minor"),
-    }
-    return table.get(key.casefold(), (0, "major" if "major" in key.casefold() else "minor"))
+    """Sharps (positive) or flats (negative) for any major or minor key, however it is spelled."""
+    match = re.fullmatch(r"\s*([a-g])([#b]?)\s+(major|minor)\s*", key.casefold())
+    if not match:
+        return 0, "major" if "major" in key.casefold() else "minor"
+    letter, accidental, mode = match.groups()
+    fifths = {"f": -1, "c": 0, "g": 1, "d": 2, "a": 3, "e": 4, "b": 5}[letter]
+    fifths += {"#": 7, "b": -7, "": 0}[accidental] - (3 if mode == "minor" else 0)
+    if fifths > 7:  # G# major would need eight sharps: write it as Ab major
+        fifths -= 12
+    elif fifths < -7:
+        fifths += 12
+    return fifths, mode
 
 
 def _vlq(value: int) -> bytes:
@@ -339,7 +334,7 @@ def _vlq(value: int) -> bytes:
 
 
 def write_midi(score: Score, path: Path) -> Path:
-    tracks = [_tempo_track(score.tempo)]
+    tracks = [_tempo_track(score.tempo, score.key)]
     channel = 0
     for part in score.parts:
         tracks.append(_part_track(part, channel, program=_program_for(part.instrument)))
@@ -351,9 +346,12 @@ def write_midi(score: Score, path: Path) -> Path:
     return path
 
 
-def _tempo_track(bpm: int) -> bytes:
+def _tempo_track(bpm: int, key: str = "") -> bytes:
     mpq = int(60_000_000 / bpm)
     events = _vlq(0) + b"\xff\x51\x03" + struct.pack(">I", mpq)[1:]
+    if re.fullmatch(r"\s*[a-g][#b]?\s+(major|minor)\s*", key.casefold()):
+        fifths, mode = key_fifths(key)
+        events += _vlq(0) + b"\xff\x59\x02" + bytes([fifths & 0xFF, 1 if mode == "minor" else 0])
     events += _vlq(0) + b"\xff\x2f\x00"
     return events
 
@@ -366,6 +364,10 @@ def _program_for(instrument: str) -> int:
         "viola": 41,
         "cello": 42,
         "strings": 48,
+        "mallet": 12,
+        "pluck": 24,
+        "bell": 14,
+        "soft_lead": 73,
     }
     return mapping.get(instrument, 0)
 

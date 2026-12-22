@@ -1,0 +1,15 @@
+@title Starlight signature B
+@composer composed by code from an identity brief
+@kind sonic-signature-bed
+@key E major
+@time 176/16
+@tempo 88
+@thesis warm lead; major_pentatonic mode from E4; arch contour
+@motif F#4 C#5 G#4
+@form one gesture
+
+[felt_piano]
+1 P: rq F#4qv48 C#5h.v48 G#4wv48 rh rq F#4qv48 C#5wv48 rw rq rq F#4qv48 C#5h.v48 G#5wv48 rh rq C#5h.v48 G#4wv48 rh.
+
+[pad]
+1 P: [E4B4]wv34 [E4B4]wv34 [E4B4]wv34 [E4B4]wv34 [E4B4]wv34 [E4B4]wv34 [E4B4]wv34 [E4B4]wv34 [E4B4]wv34 [E4B4]wv34 [E4B4]wv34

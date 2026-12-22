@@ -1,0 +1,59 @@
+{
+  "asset": "starlight-intelligence-proposal-1",
+  "verdict": "HOLD",
+  "reasons": [
+    {
+      "code": "creation",
+      "reason": "creation record: evidence is pending"
+    },
+    {
+      "code": "contributors",
+      "reason": "Frank Riemer: split is unknown (write a percentage such as 50%)"
+    },
+    {
+      "code": "contributors",
+      "reason": "contributor Frank Riemer: evidence is pending"
+    },
+    {
+      "code": "composition",
+      "reason": "composition owner is unknown"
+    },
+    {
+      "code": "composition",
+      "reason": "composition owner: evidence is pending"
+    },
+    {
+      "code": "master",
+      "reason": "master owner is unknown"
+    },
+    {
+      "code": "master",
+      "reason": "master owner: evidence is pending"
+    },
+    {
+      "code": "voice_consent",
+      "reason": "statement that no consent is needed: evidence is pending"
+    },
+    {
+      "code": "samples",
+      "reason": "sample statement: evidence is pending"
+    },
+    {
+      "code": "territory",
+      "reason": "territory is unknown"
+    },
+    {
+      "code": "disclosure",
+      "reason": "disclosure: evidence is pending"
+    },
+    {
+      "code": "release_approval",
+      "reason": "owner release approval: evidence is pending"
+    }
+  ],
+  "notes": [
+    "A signature here means a typed name, date and reference. This tool does not authenticate who typed it.",
+    "RECORD_COMPLETE means the tool checks that the record is complete and matches the files, not that it is true, and a person decides on release. It is not legal advice and publishing needs its own authorisation.",
+    "This tool does not decide whether machine-made sound can be owned or registered, or what a generator's terms allow. No source on either was opened when this workflow was built. docs/MUSIC-REGULATORS.md lists where to read; ask a qualified person before relying on ownership."
+  ]
+}

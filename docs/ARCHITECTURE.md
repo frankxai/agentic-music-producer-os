@@ -6,7 +6,7 @@ Agentic Music Producer OS is a **Hermes profile distribution plus portable skill
 
 The router chooses prompt, full lyric, score or guidance work; craft specialists produce only the selected deliverable. Authorized execution yields observed receipts. Listening, technical QA and release decisions require their own evidence. See `WORKFLOW-CONTRACTS.json` for exact handoffs.
 
-The intended installation uses a dedicated `music-producer` profile for focused Desktop/CLI sessions with its gateway stopped; source updates do not prove a host install. The same eight skills are mirrored into the default Hermes skill root so a natural-language Telegram DM can activate them without a second bot.
+The intended installation uses a dedicated `music-producer` profile for focused Desktop/CLI sessions with its gateway stopped; source updates do not prove a host install. The skills in `skills/` are mirrored into the default Hermes skill root so a natural-language Telegram DM can activate them without a second bot.
 
 ## Why one gateway
 

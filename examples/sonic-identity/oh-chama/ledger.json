@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "source_pointer": {
+    "repository": "Starlight-Intelligence/Starlight-Intelligence-System",
+    "path": "verticals/music-is/catalog/release-packets/franks-vibes_20260621_oh-chama/",
+    "commit": "79b9d54cabc4735edb2ef2bf7cc446c0abd80971",
+    "read_on": "2026-12-22",
+    "note": "Field values copied from packet.manifest.json, intake/intake.json, catalog.fields.json and rights/*.md. Audio was not copied."
+  },
+  "asset": {
+    "id": "franks-vibes_20260621_oh-chama",
+    "title": "Oh Chama",
+    "kind": "track",
+    "files": [
+      {"path": "audio/source-suno.mp3", "sha256": "902953a3ca1c70129efec20ce6ed3ba59eed2f7608bbaa8a0cd76612b0d2911a"}
+    ]
+  },
+  "creation": {
+    "method": "tool",
+    "tool": "Suno v5.5 / chirp-fenix",
+    "plan": "unknown",
+    "created_date": "2026-06-21",
+    "observed": "Public page metadata recorded ownership reason 'subscribed'. The packet says Frank still has to confirm it.",
+    "evidence": {"status": "pending", "by": "", "date": "", "ref": "rights/rights-disclosure.md"}
+  },
+  "contributors": [
+    {"name": "FrankX", "role": "public artist name; prompt and lyric authorship unconfirmed", "split": "unknown",
+     "confirmation": {"status": "pending", "by": "", "date": "", "ref": ""}}
+  ],
+  "composition": {"owner": "unknown", "evidence": {"status": "pending", "by": "", "date": "", "ref": ""}},
+  "master": {"owner": "unknown", "evidence": {"status": "pending", "by": "", "date": "", "ref": ""}},
+  "voice_consent": {
+    "required": false,
+    "statement": "Packet records vocal source as Suno and 'needs_confirmation_no_external_clone'.",
+    "evidence": {"status": "pending", "by": "", "date": "", "ref": "packet.manifest.json"}
+  },
+  "samples": {
+    "used": null,
+    "statement": "Packet records 'none_declared_needs_frank_confirmation'.",
+    "evidence": {"status": "pending", "by": "", "date": "", "ref": "rights/sample-clearance.md"}
+  },
+  "intended_uses": ["distribution", "social"],
+  "territory": "unknown",
+  "disclosure": {
+    "text": "AI-generated audio via Suno v5.5; commercial rights pending Frank confirmation.",
+    "evidence": {"status": "pending", "by": "", "date": "", "ref": "catalog.fields.json"}
+  },
+  "release_approval": {"status": "pending", "by": "", "date": "", "ref": ""},
+  "recorded_decision": {
+    "source": "ar_summary in packet.manifest.json, dated 2026-06-22",
+    "decision": "REVISE",
+    "gates": [
+      {"id": "rights_confirmation_pending", "covered_by": "creation"},
+      {"id": "artist_persona_lock_pending", "covered_by": "contributors"},
+      {"id": "distribution_wav_or_master_pending", "covered_by": null},
+      {"id": "human_listen_of_hook_cut_pending", "covered_by": null}
+    ]
+  }
+}

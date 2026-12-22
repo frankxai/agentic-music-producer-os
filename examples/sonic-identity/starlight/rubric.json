@@ -1,0 +1,100 @@
+{
+  "criteria_source": "skills/music-taste-review/SKILL.md",
+  "reviewer": null,
+  "playback": null,
+  "candidates": {
+    "A": {
+      "measured": {
+        "distance_to_others": {
+          "AB": 0.8,
+          "AC": 0.7
+        },
+        "share_of_energy_above_300hz": 0.984,
+        "rms_dbfs": -16.54,
+        "peak_dbfs": -1.5,
+        "duration_seconds": 4.049,
+        "integrated_lufs": null
+      },
+      "listening": {
+        "memorability": null,
+        "phone": null,
+        "low_volume": null,
+        "focus": null,
+        "own": null,
+        "fit_curious": null,
+        "fit_warm": null,
+        "fit_precise": null
+      },
+      "text": {
+        "intended_effect": null,
+        "strongest_choice": null,
+        "dominant_failure": null,
+        "mechanism_to_test": null
+      },
+      "decision": "HOLD",
+      "decision_reason": "No playback has been recorded."
+    },
+    "B": {
+      "measured": {
+        "distance_to_others": {
+          "AB": 0.8,
+          "BC": 0.8
+        },
+        "share_of_energy_above_300hz": 0.926,
+        "rms_dbfs": -15.57,
+        "peak_dbfs": -1.5,
+        "duration_seconds": 4.327,
+        "integrated_lufs": null
+      },
+      "listening": {
+        "memorability": null,
+        "phone": null,
+        "low_volume": null,
+        "focus": null,
+        "own": null,
+        "fit_curious": null,
+        "fit_warm": null,
+        "fit_precise": null
+      },
+      "text": {
+        "intended_effect": null,
+        "strongest_choice": null,
+        "dominant_failure": null,
+        "mechanism_to_test": null
+      },
+      "decision": "HOLD",
+      "decision_reason": "No playback has been recorded."
+    },
+    "C": {
+      "measured": {
+        "distance_to_others": {
+          "AC": 0.7,
+          "BC": 0.8
+        },
+        "share_of_energy_above_300hz": 0.997,
+        "rms_dbfs": -16.54,
+        "peak_dbfs": -1.5,
+        "duration_seconds": 3.581,
+        "integrated_lufs": null
+      },
+      "listening": {
+        "memorability": null,
+        "phone": null,
+        "low_volume": null,
+        "focus": null,
+        "own": null,
+        "fit_curious": null,
+        "fit_warm": null,
+        "fit_precise": null
+      },
+      "text": {
+        "intended_effect": null,
+        "strongest_choice": null,
+        "dominant_failure": null,
+        "mechanism_to_test": null
+      },
+      "decision": "HOLD",
+      "decision_reason": "No playback has been recorded."
+    }
+  }
+}

@@ -17,7 +17,7 @@ Brief → relevant craft → mode-specific review → one authorized action → 
 | Surface | Purpose |
 |---|---|
 | `music-producer` Hermes profile | Grok-first creative persona with authenticated OpenAI Codex fallback |
-| Eight portable skills | Orchestration, score-first composition, lyrics, meditation, Suno craft/prompting, taste, browser execution |
+| Nine portable music skills | Orchestration, score-first composition, lyrics, meditation, Suno craft/prompting, taste, browser execution, sonic identity |
 | Default-gateway mirroring | Natural Telegram prompts can execute on this machine without a second bot |
 | Background Chrome control | Uses the operator's logged-in Suno session; never stores credentials |
 | Session CLI | Reviewable brief, lyrics, style, score, and verified generation URLs |
@@ -44,7 +44,7 @@ hermes computer-use doctor
 # Preview the exact local changes
 python scripts/install_machine.py --dry-run --install-profile
 
-# Install focused profile + mirror the eight skills into the default Telegram profile
+# Install focused profile + mirror every skill in `skills/` into the default Telegram profile
 python scripts/install_machine.py --install-profile --profile-name music-producer
 
 # Make the Telegram dependencies explicit instead of relying on platform defaults
@@ -145,9 +145,19 @@ The CLI enforces readiness and review thresholds, accepts only Suno `/song/<id>`
 | `suno-ai-mastery` | Arrangement, vocal persona, production, iteration |
 | `suno-prompt-architect` | Exact Custom Mode fields |
 | `music-taste-review` | Pre-credit gate and first-listen A&R |
+| `sonic-identity` | Audio signature, intro sting or rights check for an owned track |
 | `suno-browser-operator` | Explicit logged-in Suno generation |
 
 The built-in Hermes `songwriting-and-ai-music` skill remains useful; this pack adds Frank's full orchestration, safety, taste, session receipts, and browser execution.
+
+## Sonic identity
+
+From a written brief to three short sound signatures, a looping soft bed, a rights verdict and a listening sheet, composed by code with no generation credits. See [the workflow](docs/SONIC-IDENTITY.md) and [the examples](examples/sonic-identity/README.md).
+
+```bash
+python scripts/identity_cli.py compose brief.json --out my-identity
+python scripts/identity_cli.py pack my-identity
+```
 
 ## Principles
 
@@ -172,7 +182,7 @@ The built-in Hermes `songwriting-and-ai-music` skill remains useful; this pack a
 
 ## October production fundamentals
 
-Read [Music fundamentals](docs/MUSIC-FUNDAMENTALS.md), [Provider capabilities](docs/PROVIDER-CAPABILITIES.md) and [Music factory contract](docs/MUSIC-FACTORY-CONTRACT.md). These extend the existing eight portable skills and keep the machine-local Hermes/Suno receipts intact. Shared methods stay independent of artist canon and private taste. Suno uses the authorized supervised account; documented API alternatives include Lyria, Eleven Music and fal MiniMax Music 3. Native apps/MCP must be inventoried before claiming an integration. No paid API/account smoke test or machine installation is implied by this source update.
+Read [Music fundamentals](docs/MUSIC-FUNDAMENTALS.md), [Provider capabilities](docs/PROVIDER-CAPABILITIES.md) and [Music factory contract](docs/MUSIC-FACTORY-CONTRACT.md). These extend the existing portable music skills and keep the machine-local Hermes/Suno receipts intact. Shared methods stay independent of artist canon and private taste. Suno uses the authorized supervised account; documented API alternatives include Lyria, Eleven Music and fal MiniMax Music 3. Native apps/MCP must be inventoried before claiming an integration. No paid API/account smoke test or machine installation is implied by this source update.
 
 ## Production and customer-pack edition
 
