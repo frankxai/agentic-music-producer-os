@@ -235,6 +235,24 @@ def constraints(brief: dict) -> dict:
     return merged
 
 
+def tempo_range(low: int, high: int, rules: dict) -> tuple[int, int]:
+    """A trait's own tempo range inside the limits, or the nearest allowed tempo when it lies outside them."""
+    inside = max(low, rules["tempo_min"]), min(high, rules["tempo_max"])
+    if inside[0] <= inside[1]:
+        return inside
+    nearest = rules["tempo_min"] if high < rules["tempo_min"] else rules["tempo_max"]
+    return nearest, nearest
+
+
+def short_head(brief: dict, lengths: list[int], tempo: int) -> int:
+    """Length in sixteenths of each of the two notes before the short cut's landing note, cut down to fit the limit."""
+    latest = brief["length_limits"]["short_max_seconds"] - 0.25  # the landing note needs room to sound
+    for head in range(min(2, lengths[0]), 0, -1):
+        if head * 2 * 15 / tempo <= latest:
+            return head
+    raise ValueError("the tempo is too slow for the short cut")
+
+
 def pitch_name(midi: int) -> str:
     return f"{SHARPS[midi % 12]}{midi // 12 - 1}"
 
@@ -261,10 +279,7 @@ def draft(brief: dict, variant: int, attempt: int) -> dict:
     rng = random.Random(f"{brief['id']}:{brief.get('seed', 1)}:{variant}:{attempt}")
 
     mode = spec["mode"] if spec["mode"] not in rules["modes_excluded"] else "major"
-    low, high = spec["tempo"]
-    low, high = max(low, rules["tempo_min"]), min(high, rules["tempo_max"])
-    if low > high:  # the trait's own range is outside the limits: take the nearest allowed tempo
-        low = high = rules["tempo_min"] if spec["tempo"][1] < rules["tempo_min"] else rules["tempo_max"]
+    low, high = tempo_range(*spec["tempo"], rules)
     tempo = rng.randrange(int(low), int(high) + 1, 2)
     centre = min(max(spec["centre"], rules["centre_min"]), rules["centre_max"])
     tonic = centre - rng.randrange(0, 6)
@@ -371,7 +386,7 @@ def cut_scores(brief: dict, item: dict) -> dict[str, str]:
 
     # Short cut: first two notes and the landing note.
     short_notes = [notes[0], notes[1], notes[-1]]
-    head = max(1, min(2, lengths[0]))
+    head = short_head(brief, lengths, item["tempo"])
     texts["short"] = _score_text(
         title, item, "short", item["tempo"], [(voice, _tokens(short_notes, [head, head, 4], velocity))], head * 2 + 4
     )
@@ -564,7 +579,9 @@ def read_full(path: Path, brief: dict) -> dict:
     if starts[-1] * second > limits["full_max_seconds"] - 0.25:
         wrong(f"too long: the last note starts at {starts[-1] * second:.1f} seconds and the full cut may last "
               f"{limits['full_max_seconds']}. Use shorter lengths or a higher @tempo")
-    if (min(2, lengths[0]) * 2) * second > limits["short_max_seconds"] - 0.25:
+    try:
+        short_head(brief, lengths, int(tempo))
+    except ValueError:
         wrong("the @tempo is too slow for the short cut. Raise it")
     return {"notes": notes, "lengths": lengths, "tempo": int(tempo), "voice": voices[0],
             "velocity": max(1, min(127, loud)), "tokens": sounding, "total": clock}
@@ -693,7 +710,7 @@ def wanted_profile(brief: dict) -> dict:
         modes.append("minor" if spec["mode"] == "dorian" else "major")
     low, high = sum(lows) / 3, sum(highs) / 3
     profile = {
-        "tempo_bpm": [max(rules["tempo_min"], round(low)), min(rules["tempo_max"], round(high))],
+        "tempo_bpm": list(tempo_range(round(low), round(high), rules)),
         "key_mode": "major" if modes.count("major") >= 2 or "minor" in rules["modes_excluded"] else "minor",
         "duration_seconds": [10, 60],
         "lufs_integrated": [-24, -10],

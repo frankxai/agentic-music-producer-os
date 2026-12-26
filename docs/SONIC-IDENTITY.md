@@ -41,7 +41,8 @@ A note is pitch, length and loudness, for example `D5ev82`; loudness is optional
 Python 3.11 or later, standard library only. From the repository root:
 
 ```bash
-python scripts/identity_cli.py validate examples/sonic-identity/starlight/brief.json
+cp skills/sonic-identity/starter-brief.json brief.json   # then replace every field with your own answers
+python scripts/identity_cli.py validate brief.json
 python scripts/identity_cli.py compose brief.json --out my-identity
 python scripts/identity_cli.py distinct my-identity
 python scripts/identity_cli.py pack my-identity

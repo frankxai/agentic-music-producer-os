@@ -7,6 +7,7 @@ import array
 import contextlib
 import copy
 import io
+import itertools
 import json
 import math
 import shutil
@@ -24,6 +25,7 @@ import identity_cli as cli  # noqa: E402
 import identity_synth as synth  # noqa: E402
 import scorelib  # noqa: E402
 from identity_sheet import pack  # noqa: E402
+from install_machine import stage_profile_payload  # noqa: E402
 
 EXAMPLES = ROOT / "examples" / "sonic-identity"
 BRIEF = json.loads((EXAMPLES / "starlight" / "brief.json").read_text(encoding="utf-8"))
@@ -542,7 +544,61 @@ class SecondRoundTests(unittest.TestCase):
         self.assertGreaterEqual(doc.split("## Where to use it")[1].split("\n## ")[0].count("Not connected yet"), 3)
 
 
+class LimitTests(unittest.TestCase):
+    def brief(self, traits, avoid, short=1.5):
+        return brief_with(
+            traits=[{"trait": trait, "avoid": avoid} for trait in traits],
+            instruments={"wanted": [], "ruled_out": []},
+            length_limits={**BRIEF["length_limits"], "short_max_seconds": short},
+        )
+
+    def test_every_trait_mix_fits_every_short_limit(self):
+        for traits in itertools.combinations(cli.CONFIG["traits"], 3):
+            for avoid in cli.CONFIG["avoid"]:
+                for short in (0.8, 1.0, 1.5):
+                    brief = self.brief(traits, avoid, short)
+                    self.assertEqual(cli.brief_problems(brief), [])
+                    for variant in range(3):
+                        item = cli.draft(brief, variant, 0)
+                        head = cli.short_head(brief, item["lengths"], item["tempo"])
+                        self.assertLessEqual(head * 2 * 15 / item["tempo"], short - 0.25, (traits, avoid, short))
+
+    def test_the_shortest_cut_renders_at_the_limit_the_brief_sets(self):
+        brief = brief_with(length_limits={**BRIEF["length_limits"], "short_max_seconds": 0.8})
+        with tempfile.TemporaryDirectory() as temp:
+            for item in cli.candidates(brief):
+                cli.write_text(Path(temp) / f"{item['variant']}-short.score.txt", cli.cut_scores(brief, item)["short"])
+                self.assertEqual(cli.render_cut(brief, item, Path(temp), "short")["duration_seconds"], 0.8)
+
+    def test_a_tempo_no_short_cut_can_fit_is_refused_in_plain_words(self):
+        brief = brief_with(length_limits={**BRIEF["length_limits"], "short_max_seconds": 0.8})
+        with self.assertRaisesRegex(ValueError, "too slow for the short cut"):
+            cli.short_head(brief, [4, 4, 8], 50)
+
+    def test_find_never_asks_for_an_impossible_tempo(self):
+        for traits in itertools.combinations(cli.CONFIG["traits"], 3):
+            for avoid in cli.CONFIG["avoid"]:
+                low, high = cli.wanted_profile(self.brief(traits, avoid))["tempo_bpm"]
+                self.assertLessEqual(low, high, (traits, avoid))
+
+    def test_find_matches_the_tempo_compose_picks_when_the_traits_are_outside_the_limits(self):
+        brief = self.brief(("calm", "warm", "gentle"), "sleepy")
+        self.assertEqual({item["tempo"] for item in cli.candidates(brief)}, {92})
+        states = [cli.rank(brief, {"tracks": [{"id": "t", "tempo_bpm": bpm}]})["results"][0]["reasons"]["tempo"]["state"]
+                  for bpm in (91, 92, 93)]
+        self.assertEqual(states, ["miss", "match", "miss"])
+
+
 class CatalogAndExampleTests(unittest.TestCase):
+    def test_the_starter_brief_ships_with_the_profile_and_is_the_one_the_steps_name(self):
+        name = "skills/sonic-identity/starter-brief.json"
+        for text in ("skills/sonic-identity/SKILL.md", "docs/SONIC-IDENTITY.md"):
+            self.assertIn(name, (ROOT / text).read_text(encoding="utf-8"))
+        with stage_profile_payload(ROOT) as staged:
+            brief = cli.load_brief(staged / name)
+        self.assertEqual(brief["status"], "proposal")
+        self.assertNotEqual(brief["id"], BRIEF["id"])
+
     def test_rank_shows_reasons_and_unknowns(self):
         catalog = {"tracks": [
             {"id": "fit", "tempo_bpm": 100, "key": "C major", "duration_seconds": "20", "lufs_integrated": -16,

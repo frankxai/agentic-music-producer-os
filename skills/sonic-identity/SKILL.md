@@ -9,7 +9,7 @@ Read `docs/SONIC-IDENTITY.md` and `docs/MUSIC-REGULATORS.md` from repository roo
 
 The path: brief, composition direction, production, a rubric a person fills, cover direction, rights check, release checklist.
 
-1. Brief. Write `brief.json` with the owner: who, audience, three traits each with a word to avoid, where it will be heard, length limits (including `bed_seconds`), instruments wanted and ruled out, references as musical attributes only. Copy `examples/sonic-identity/starlight/brief.json` and give it a new `id`. The accepted words are listed in the doc. Say `proposal` unless the owner has adopted the sound.
+1. Brief. Write `brief.json` with the owner: who, audience, three traits each with a word to avoid, where it will be heard, length limits (including `bed_seconds`), instruments wanted and ruled out, references as musical attributes only. Copy `skills/sonic-identity/starter-brief.json`, replace every field with the owner's answers and give it a new `id`. The accepted words are listed in the doc. Say `proposal` unless the owner has adopted the sound.
 2. `validate brief.json`. If it rejects a name, voice request or comparison, rewrite as attributes. Do not work around the rule.
 3. `compose brief.json --out <dir>`, then `distinct <dir>`, then `pack <dir>`.
 4. Composition direction and production: `composition-direction.md` says what to keep, what may change and the production steps.
