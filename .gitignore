@@ -19,6 +19,7 @@ local/
 runs/
 catalog/**/build/
 *.preview.wav
+examples/**/*.wav
 lyria-take.*
 lyria-receipt.json
 

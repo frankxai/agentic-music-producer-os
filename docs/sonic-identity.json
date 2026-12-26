@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "note": "Design choices made for this repository. They are starting rules for composing, not measured findings about how listeners react.",
+  "voices": ["mallet", "felt_piano", "pluck", "bell", "soft_lead"],
+  "distinct": {"interval_weight": 0.6, "rhythm_weight": 0.4, "threshold": 0.35},
+  "traits": {
+    "curious": {"mode": "lydian", "contours": ["question", "leap_step"], "rhythm": "syncopated", "tempo": [96, 112], "centre": 72, "voices": ["pluck", "mallet", "soft_lead"], "brightness": 0.6, "velocity": 82, "cover": "an open path or half-turned object with one lit point ahead"},
+    "warm": {"mode": "major_pentatonic", "contours": ["arch", "settle"], "rhythm": "broad", "tempo": [80, 96], "centre": 67, "voices": ["felt_piano", "soft_lead", "mallet"], "brightness": 0.35, "velocity": 78, "cover": "soft side light on a touchable surface in amber and clay tones"},
+    "precise": {"mode": "major", "contours": ["rise", "leap_step"], "rhythm": "even", "tempo": [100, 116], "centre": 74, "voices": ["mallet", "pluck", "bell"], "brightness": 0.55, "velocity": 84, "cover": "a strict grid with one element placed exactly, generous margins"},
+    "bold": {"mode": "mixolydian", "contours": ["leap_step", "rise"], "rhythm": "dotted", "tempo": [96, 120], "centre": 67, "voices": ["pluck", "felt_piano", "bell"], "brightness": 0.7, "velocity": 100, "cover": "one large shape in two high-contrast colours"},
+    "calm": {"mode": "major_pentatonic", "contours": ["settle", "arch"], "rhythm": "broad", "tempo": [66, 84], "centre": 67, "voices": ["soft_lead", "felt_piano", "bell"], "brightness": 0.3, "velocity": 70, "cover": "a wide horizon with few elements and low contrast"},
+    "playful": {"mode": "major", "contours": ["bounce", "question"], "rhythm": "skip", "tempo": [108, 126], "centre": 74, "voices": ["mallet", "pluck", "bell"], "brightness": 0.65, "velocity": 88, "cover": "shapes in uneven sizes that look mid-movement"},
+    "hopeful": {"mode": "lydian", "contours": ["rise", "question"], "rhythm": "dotted", "tempo": [88, 108], "centre": 72, "voices": ["bell", "felt_piano", "soft_lead"], "brightness": 0.55, "velocity": 82, "cover": "a gradient that lightens toward the top edge"},
+    "grounded": {"mode": "dorian", "contours": ["settle", "arch"], "rhythm": "even", "tempo": [76, 96], "centre": 65, "voices": ["felt_piano", "pluck", "mallet"], "brightness": 0.4, "velocity": 84, "cover": "a low, wide composition with stone or wood texture"},
+    "confident": {"mode": "major", "contours": ["rise", "arch"], "rhythm": "dotted", "tempo": [92, 112], "centre": 69, "voices": ["felt_piano", "pluck", "bell"], "brightness": 0.55, "velocity": 94, "cover": "a centred subject, level horizon, solid colour field"},
+    "gentle": {"mode": "major_pentatonic", "contours": ["arch", "settle"], "rhythm": "broad", "tempo": [72, 92], "centre": 69, "voices": ["soft_lead", "mallet", "felt_piano"], "brightness": 0.3, "velocity": 68, "cover": "rounded forms, paper texture, pale colour"}
+  },
+  "avoid": {
+    "cold": {"voices_excluded": ["bell"], "brightness_max": 0.55, "cover_not": "blue-grey sterile surfaces or hard chrome"},
+    "frantic": {"tempo_max": 108, "min_divisions": 2, "cover_not": "motion blur, clutter or many competing points"},
+    "solemn": {"modes_excluded": ["dorian", "minor"], "tempo_min": 88, "centre_min": 69, "cover_not": "funereal black, monuments or heavy serif gravity"},
+    "childish": {"centre_max": 71, "cover_not": "cartoon mascots, primary-colour blocks or confetti"},
+    "aggressive": {"velocity_max": 84, "brightness_max": 0.55, "cover_not": "sharp spikes, red warning colour or shouting type"},
+    "harsh": {"brightness_max": 0.45, "cover_not": "clipped whites and hard-edged noise"},
+    "sleepy": {"tempo_min": 92, "cover_not": "fog, night scenes or faded low contrast"},
+    "vague": {"end_on_tonic": true, "cover_not": "soft unfocused gradients with no subject"}
+  }
+}

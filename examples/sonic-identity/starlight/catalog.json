@@ -1,0 +1,59 @@
+{
+  "note": "Tracks already held by this project. Candidates are unreleased and their rights verdict is HOLD.",
+  "tracks": [
+    {
+      "id": "franks-vibes_20260621_oh-chama",
+      "title": "Oh Chama",
+      "tempo_bpm": null,
+      "key": null,
+      "duration_seconds": 274.48,
+      "lufs_integrated": -13.0,
+      "vocals": true,
+      "tags": [
+        "progressive house",
+        "euphoric electronic",
+        "glossy dance-pop"
+      ],
+      "basis": "duration and loudness measured in the Starlight release packet; vocals and tags declared there; tempo and key not recorded"
+    },
+    {
+      "id": "starlight-A-bed",
+      "title": "Starlight candidate A soft bed",
+      "tempo_bpm": 98,
+      "key": "G major",
+      "duration_seconds": 30.0,
+      "lufs_integrated": null,
+      "vocals": false,
+      "tags": [
+        "curious"
+      ],
+      "basis": "duration measured; tempo, key and tags declared by compose; loudness in LUFS not measured"
+    },
+    {
+      "id": "starlight-B-bed",
+      "title": "Starlight candidate B soft bed",
+      "tempo_bpm": 88,
+      "key": "E major",
+      "duration_seconds": 30.0,
+      "lufs_integrated": null,
+      "vocals": false,
+      "tags": [
+        "warm"
+      ],
+      "basis": "duration measured; tempo, key and tags declared by compose; loudness in LUFS not measured"
+    },
+    {
+      "id": "starlight-C-bed",
+      "title": "Starlight candidate C soft bed",
+      "tempo_bpm": 106,
+      "key": "B major",
+      "duration_seconds": 30.0,
+      "lufs_integrated": null,
+      "vocals": false,
+      "tags": [
+        "precise"
+      ],
+      "basis": "duration measured; tempo, key and tags declared by compose; loudness in LUFS not measured"
+    }
+  ]
+}

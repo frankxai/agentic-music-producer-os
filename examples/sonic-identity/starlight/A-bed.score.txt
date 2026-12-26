@@ -1,0 +1,15 @@
+@title Starlight signature A
+@composer composed by code from an identity brief
+@kind sonic-signature-bed
+@key G major
+@time 196/16
+@tempo 98
+@thesis curious lead; lydian mode from G4; leap_step contour
+@motif A4 D5 C#5 B4
+@form one gesture
+
+[pluck]
+1 P: rq A4hv48 D5qv48 C#5qv48 B4wv48 rh. rs rq A4hv48 D5wv48 rw rq rs rq A4hv48 D5qv48 C#5qv48 B5wv48 rh. rs rq C#5qv48 B4wv48 rw rh rs
+
+[pad]
+1 P: [G3D4]wv34 [G3D4]wv34 [G3D4]wv34 [G3D4]wv34 [G3D4]wv34 [G3D4]wv34 [G3D4]wv34 [G3D4]wv34 [G3D4]wv34 [G3D4]wv34 [G3D4]wv34 [G3D4]wv34 [G3D4]qv34

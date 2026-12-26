@@ -1,0 +1,28 @@
+{
+  "threshold": 0.35,
+  "pairs": [
+    {
+      "pair": "AB",
+      "interval": 1.0,
+      "rhythm": 0.5,
+      "total": 0.8,
+      "distinct": true
+    },
+    {
+      "pair": "AC",
+      "interval": 1.0,
+      "rhythm": 0.25,
+      "total": 0.7,
+      "distinct": true
+    },
+    {
+      "pair": "BC",
+      "interval": 1.0,
+      "rhythm": 0.5,
+      "total": 0.8,
+      "distinct": true
+    }
+  ],
+  "passed": true,
+  "scope": "The three candidates were compared only with each other. Nothing was compared with existing tunes, brand sounds or trademarks."
+}

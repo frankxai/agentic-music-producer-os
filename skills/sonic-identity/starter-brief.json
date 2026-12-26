@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "my-brand-proposal-1",
+  "name": "My brand",
+  "status": "proposal",
+  "owner": "Your name",
+  "who": "What you make, in one sentence. This brief is a proposal.",
+  "audience": "Who will hear it, and when",
+  "traits": [
+    {
+      "trait": "confident",
+      "avoid": "aggressive"
+    },
+    {
+      "trait": "warm",
+      "avoid": "sleepy"
+    },
+    {
+      "trait": "precise",
+      "avoid": "cold"
+    }
+  ],
+  "heard": [
+    "podcast"
+  ],
+  "length_limits": {
+    "full_max_seconds": 5,
+    "short_max_seconds": 1.5,
+    "bed_seconds": 30
+  },
+  "instruments": {
+    "wanted": [],
+    "ruled_out": []
+  },
+  "references": [
+    "a short clear figure that ends settled",
+    "soft attack, no percussion, no voice"
+  ],
+  "seed": 1
+}

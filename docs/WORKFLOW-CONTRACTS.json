@@ -84,6 +84,22 @@
       "next": "generation"
     },
     {
+      "id": "sonic-identity",
+      "entry": "sonic-identity",
+      "specialists": [
+        "music-taste-review"
+      ],
+      "mode": "identity",
+      "outputs": [
+        "score-midi-wav-candidates",
+        "listening-sheet.html",
+        "ledger.json",
+        "release-checklist.md"
+      ],
+      "review_scope": "score",
+      "next": "listening"
+    },
+    {
       "id": "generation",
       "entry": "suno-browser-operator",
       "specialists": [],

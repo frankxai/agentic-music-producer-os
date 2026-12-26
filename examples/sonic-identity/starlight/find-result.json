@@ -1,0 +1,158 @@
+{
+  "wanted": {
+    "tempo_bpm": [
+      92,
+      108
+    ],
+    "key_mode": "major",
+    "duration_seconds": [
+      10,
+      60
+    ],
+    "lufs_integrated": [
+      -24,
+      -10
+    ],
+    "vocals": false,
+    "tags": [
+      "curious",
+      "warm",
+      "precise"
+    ]
+  },
+  "results": [
+    {
+      "id": "starlight-A-bed",
+      "title": "Starlight candidate A soft bed",
+      "score": 0.909,
+      "known_share": 0.909,
+      "reasons": {
+        "tempo": {
+          "state": "match",
+          "why": "98 BPM; wanted 92 to 108"
+        },
+        "duration": {
+          "state": "match",
+          "why": "30 s; wanted 10 to 60"
+        },
+        "loudness": {
+          "state": "unknown",
+          "why": "lufs_integrated is not recorded"
+        },
+        "key": {
+          "state": "match",
+          "why": "G major; wanted major"
+        },
+        "vocals": {
+          "state": "match",
+          "why": "no vocals; wanted none"
+        },
+        "tags": {
+          "state": "match",
+          "why": "shares curious"
+        }
+      },
+      "basis": "duration measured; tempo, key and tags declared by compose; loudness in LUFS not measured"
+    },
+    {
+      "id": "starlight-C-bed",
+      "title": "Starlight candidate C soft bed",
+      "score": 0.909,
+      "known_share": 0.909,
+      "reasons": {
+        "tempo": {
+          "state": "match",
+          "why": "106 BPM; wanted 92 to 108"
+        },
+        "duration": {
+          "state": "match",
+          "why": "30 s; wanted 10 to 60"
+        },
+        "loudness": {
+          "state": "unknown",
+          "why": "lufs_integrated is not recorded"
+        },
+        "key": {
+          "state": "match",
+          "why": "B major; wanted major"
+        },
+        "vocals": {
+          "state": "match",
+          "why": "no vocals; wanted none"
+        },
+        "tags": {
+          "state": "match",
+          "why": "shares precise"
+        }
+      },
+      "basis": "duration measured; tempo, key and tags declared by compose; loudness in LUFS not measured"
+    },
+    {
+      "id": "starlight-B-bed",
+      "title": "Starlight candidate B soft bed",
+      "score": 0.636,
+      "known_share": 0.909,
+      "reasons": {
+        "tempo": {
+          "state": "miss",
+          "why": "88 BPM; wanted 92 to 108"
+        },
+        "duration": {
+          "state": "match",
+          "why": "30 s; wanted 10 to 60"
+        },
+        "loudness": {
+          "state": "unknown",
+          "why": "lufs_integrated is not recorded"
+        },
+        "key": {
+          "state": "match",
+          "why": "E major; wanted major"
+        },
+        "vocals": {
+          "state": "match",
+          "why": "no vocals; wanted none"
+        },
+        "tags": {
+          "state": "match",
+          "why": "shares warm"
+        }
+      },
+      "basis": "duration measured; tempo, key and tags declared by compose; loudness in LUFS not measured"
+    },
+    {
+      "id": "franks-vibes_20260621_oh-chama",
+      "title": "Oh Chama",
+      "score": 0.091,
+      "known_share": 0.636,
+      "reasons": {
+        "tempo": {
+          "state": "unknown",
+          "why": "tempo_bpm is not recorded"
+        },
+        "duration": {
+          "state": "miss",
+          "why": "274.48 s; wanted 10 to 60"
+        },
+        "loudness": {
+          "state": "match",
+          "why": "-13 LUFS; wanted -24 to -10"
+        },
+        "key": {
+          "state": "unknown",
+          "why": "key is not recorded"
+        },
+        "vocals": {
+          "state": "miss",
+          "why": "has vocals; wanted none"
+        },
+        "tags": {
+          "state": "miss",
+          "why": "no shared tag among: progressive house, euphoric electronic, glossy dance-pop"
+        }
+      },
+      "basis": "duration and loudness measured in the Starlight release packet; vocals and tags declared there; tempo and key not recorded"
+    }
+  ],
+  "note": "Score is the weighted share of criteria that match. Unknown fields earn nothing. It is not a listening judgement."
+}

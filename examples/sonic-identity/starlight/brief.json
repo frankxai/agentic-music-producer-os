@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "starlight-intelligence-proposal-1",
+  "name": "Starlight",
+  "status": "proposal",
+  "owner": "Frank Riemer",
+  "who": "Starlight Intelligence. This brief is a proposal. It is not an adopted brand sound.",
+  "audience": "People building their own AI systems who hear it at the start or end of a piece of work",
+  "traits": [
+    {
+      "trait": "curious",
+      "avoid": "cold"
+    },
+    {
+      "trait": "warm",
+      "avoid": "frantic"
+    },
+    {
+      "trait": "precise",
+      "avoid": "solemn"
+    }
+  ],
+  "heard": [
+    "podcast",
+    "video_end_card",
+    "app"
+  ],
+  "length_limits": {
+    "full_max_seconds": 5,
+    "short_max_seconds": 1.5,
+    "bed_seconds": 30
+  },
+  "instruments": {
+    "wanted": [],
+    "ruled_out": []
+  },
+  "references": [
+    "a short clear figure that ends settled",
+    "soft attack, no percussion, no voice"
+  ],
+  "seed": 1
+}

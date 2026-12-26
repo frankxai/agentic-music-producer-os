@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "brief_id": "starlight-intelligence-proposal-1",
+  "name": "Starlight",
+  "status": "proposal",
+  "seed": 1,
+  "signatures": [
+    {
+      "variant": "A",
+      "lead_trait": "curious",
+      "mode": "lydian",
+      "tonic": "G4",
+      "tempo": 98,
+      "voice": "pluck",
+      "contour": "leap_step",
+      "rhythm": "syncopated",
+      "notes": [
+        "A4",
+        "D5",
+        "C#5",
+        "B4"
+      ],
+      "lengths": [
+        4,
+        2,
+        2,
+        8
+      ],
+      "velocity": 82,
+      "brightness": 0.55,
+      "derived_from": "0d4ce22bd0dc45503e1bdbcbe4db9e6e103eb689cbe9b2da99c0720c79403ec0",
+      "files": {
+        "full": {
+          "score": {
+            "path": "A-full.score.txt",
+            "sha256": "0d4ce22bd0dc45503e1bdbcbe4db9e6e103eb689cbe9b2da99c0720c79403ec0"
+          },
+          "midi": {
+            "path": "A-full.mid",
+            "sha256": "5165762771c5c435067b9b8fe9ed65ddf2197e95b67c59dc6d1496f3ba146b81"
+          },
+          "wav": {
+            "path": "A-full.wav",
+            "sha256": "054d999c536654270490d03b3f8e72f83f9532c0757ad623cf3c27916cbfbdaf"
+          }
+        },
+        "short": {
+          "score": {
+            "path": "A-short.score.txt",
+            "sha256": "aec519d269f482608377fb443feafdd23a13a368a6483e74872a2139b9dd547c"
+          },
+          "midi": {
+            "path": "A-short.mid",
+            "sha256": "ef2c9ecec8904377c3fd62423600252ca5a29b2262913970e8fb2d30cdfff8bf"
+          },
+          "wav": {
+            "path": "A-short.wav",
+            "sha256": "9074d723eddf7be75c04eae83c62b5c154d14f95dd9d0e0c579a9e22b998e175"
+          }
+        },
+        "bed": {
+          "score": {
+            "path": "A-bed.score.txt",
+            "sha256": "4fdf40aac87036ead56ad75897223b510c615831d6911b1451aada5f62ad5a42"
+          },
+          "midi": {
+            "path": "A-bed.mid",
+            "sha256": "fe75b1e7420e5959f9439338103c9158e951587bfead323dbf4026468014ca01"
+          },
+          "wav": {
+            "path": "A-bed.wav",
+            "sha256": "5cb2451ea54b8c0f1c24bada186672eb8ad7adcfb5311ba0096788eb0f89ace1"
+          }
+        }
+      },
+      "measured": {
+        "full": {
+          "seam_step": 0.0,
+          "seam_near_step": 0.12924,
+          "seam_level_db": 91.52,
+          "duration_seconds": 4.049,
+          "sample_rate_hz": 48000,
+          "peak_dbfs": -1.5,
+          "rms_dbfs": -16.54,
+          "full_scale_samples": 0,
+          "first_sample": 0.0,
+          "last_sample": 0.0,
+          "share_of_energy_above_300hz": 0.984,
+          "side_to_mid_db": -2.95
+        },
+        "short": {
+          "seam_step": 0.0,
+          "seam_near_step": 0.1123,
+          "seam_level_db": 19.59,
+          "duration_seconds": 1.5,
+          "sample_rate_hz": 48000,
+          "peak_dbfs": -1.5,
+          "rms_dbfs": -14.58,
+          "full_scale_samples": 0,
+          "first_sample": 0.0,
+          "last_sample": 0.0,
+          "share_of_energy_above_300hz": 0.981,
+          "side_to_mid_db": -2.85
+        },
+        "bed": {
+          "seam_step": 0.00192,
+          "seam_near_step": 0.00607,
+          "seam_level_db": -0.1,
+          "duration_seconds": 30.0,
+          "sample_rate_hz": 48000,
+          "peak_dbfs": -14.0,
+          "rms_dbfs": -25.72,
+          "full_scale_samples": 0,
+          "first_sample": 0.00021,
+          "last_sample": 0.00208,
+          "share_of_energy_above_300hz": 0.37,
+          "side_to_mid_db": -0.18
+        }
+      }
+    },
+    {
+      "variant": "B",
+      "lead_trait": "warm",
+      "mode": "major_pentatonic",
+      "tonic": "E4",
+      "tempo": 88,
+      "voice": "felt_piano",
+      "contour": "arch",
+      "rhythm": "broad",
+      "notes": [
+        "F#4",
+        "C#5",
+        "G#4"
+      ],
+      "lengths": [
+        2,
+        6,
+        8
+      ],
+      "velocity": 78,
+      "brightness": 0.35,
+      "derived_from": "bea1187acae23ed56c0c6637fa25b892d8cf0d7e19ba7274610179c60cafddcd",
+      "files": {
+        "full": {
+          "score": {
+            "path": "B-full.score.txt",
+            "sha256": "bea1187acae23ed56c0c6637fa25b892d8cf0d7e19ba7274610179c60cafddcd"
+          },
+          "midi": {
+            "path": "B-full.mid",
+            "sha256": "235f2796185dd635db8ae956bbe137039a6b99af2520bda3a4b635dc6eb17ed0"
+          },
+          "wav": {
+            "path": "B-full.wav",
+            "sha256": "a500b7a06af7dc53105743128a175c246289f82c2983e34eec9d4a87da46d5bd"
+          }
+        },
+        "short": {
+          "score": {
+            "path": "B-short.score.txt",
+            "sha256": "5d4ebf748fa8809cb92df1a557b8ce540b06863a3ae5c813524fda7e4755613c"
+          },
+          "midi": {
+            "path": "B-short.mid",
+            "sha256": "ab7c77bd39bc9a16225be06e5437bb256aa5ba83e8a761bd0d50fc93ab2cdfab"
+          },
+          "wav": {
+            "path": "B-short.wav",
+            "sha256": "f0c1b4807b822f42f6b4b5d4587ecc5883c16099f1984d25c92a14f0ff6cda85"
+          }
+        },
+        "bed": {
+          "score": {
+            "path": "B-bed.score.txt",
+            "sha256": "88ee81701240839ef54426b7cff04e0440b5a8457301cb8945c1925824c91668"
+          },
+          "midi": {
+            "path": "B-bed.mid",
+            "sha256": "186d8acba8e6e5c038dbe41818cc4b74e6e15da07aee5605d25144c46a09d0f9"
+          },
+          "wav": {
+            "path": "B-bed.wav",
+            "sha256": "2b88bed5e85429673a04e1d5371ba6c1c86b6ae6dd109b1592ec17f147c6398f"
+          }
+        }
+      },
+      "measured": {
+        "full": {
+          "seam_step": 0.0,
+          "seam_near_step": 0.06622,
+          "seam_level_db": 65.84,
+          "duration_seconds": 4.327,
+          "sample_rate_hz": 48000,
+          "peak_dbfs": -1.5,
+          "rms_dbfs": -15.57,
+          "full_scale_samples": 0,
+          "first_sample": 0.0,
+          "last_sample": 0.0,
+          "share_of_energy_above_300hz": 0.926,
+          "side_to_mid_db": -2.09
+        },
+        "short": {
+          "seam_step": 0.0,
+          "seam_near_step": 0.05786,
+          "seam_level_db": 18.44,
+          "duration_seconds": 1.5,
+          "sample_rate_hz": 48000,
+          "peak_dbfs": -1.5,
+          "rms_dbfs": -12.24,
+          "full_scale_samples": 0,
+          "first_sample": 0.0,
+          "last_sample": 0.0,
+          "share_of_energy_above_300hz": 0.926,
+          "side_to_mid_db": -2.14
+        },
+        "bed": {
+          "seam_step": 0.00177,
+          "seam_near_step": 0.00983,
+          "seam_level_db": -1.01,
+          "duration_seconds": 30.0,
+          "sample_rate_hz": 48000,
+          "peak_dbfs": -14.0,
+          "rms_dbfs": -25.45,
+          "full_scale_samples": 0,
+          "first_sample": 0.00031,
+          "last_sample": 0.00156,
+          "share_of_energy_above_300hz": 0.868,
+          "side_to_mid_db": -0.14
+        }
+      }
+    },
+    {
+      "variant": "C",
+      "lead_trait": "precise",
+      "mode": "major",
+      "tonic": "B4",
+      "tempo": 106,
+      "voice": "mallet",
+      "contour": "rise",
+      "rhythm": "even",
+      "notes": [
+        "C#5",
+        "D#5",
+        "F#5",
+        "B5"
+      ],
+      "lengths": [
+        2,
+        2,
+        2,
+        8
+      ],
+      "velocity": 84,
+      "brightness": 0.55,
+      "derived_from": "9752cc524266b78cd9a447318a632366e1c1121cc67937f3f3bd3d835a8f8d62",
+      "files": {
+        "full": {
+          "score": {
+            "path": "C-full.score.txt",
+            "sha256": "9752cc524266b78cd9a447318a632366e1c1121cc67937f3f3bd3d835a8f8d62"
+          },
+          "midi": {
+            "path": "C-full.mid",
+            "sha256": "12fc851776e5b6523636074da08241f52cf1b39299d4aa965d552536cb8a45f9"
+          },
+          "wav": {
+            "path": "C-full.wav",
+            "sha256": "4132b54ed2b76e9cce6a5e69ebd7d3e26222bbb2fbc3e62d14acfd30304a2bbf"
+          }
+        },
+        "short": {
+          "score": {
+            "path": "C-short.score.txt",
+            "sha256": "e5a5d03643001f45877cfc2ff95fa048d5bdc4345964a504359d87e52ae66a1a"
+          },
+          "midi": {
+            "path": "C-short.mid",
+            "sha256": "3c7767a9786dfb660f36177fed7195704203758bc2005f19b0dd3668f547a3bc"
+          },
+          "wav": {
+            "path": "C-short.wav",
+            "sha256": "b56e71791f86224d9cfe1744bcb783ee0750286b9af1bb1175b252796cd15043"
+          }
+        },
+        "bed": {
+          "score": {
+            "path": "C-bed.score.txt",
+            "sha256": "d1a0d77b09f14910f741e7f27732c02386bf0fd1eaf03100026633bca1bb7c83"
+          },
+          "midi": {
+            "path": "C-bed.mid",
+            "sha256": "c6843f80043411010f433c4f69b24a9e14bbd65da4f9e1f79dbd0c296d5bdaa7"
+          },
+          "wav": {
+            "path": "C-bed.wav",
+            "sha256": "3e882e7f38a25726ec77cde13bfcfd33aa0a8baa49af18934f5438ac379f9f07"
+          }
+        }
+      },
+      "measured": {
+        "full": {
+          "seam_step": 0.0,
+          "seam_near_step": 0.0954,
+          "seam_level_db": 88.62,
+          "duration_seconds": 3.581,
+          "sample_rate_hz": 48000,
+          "peak_dbfs": -1.5,
+          "rms_dbfs": -16.54,
+          "full_scale_samples": 0,
+          "first_sample": 0.0,
+          "last_sample": 0.0,
+          "share_of_energy_above_300hz": 0.997,
+          "side_to_mid_db": -2.55
+        },
+        "short": {
+          "seam_step": 0.0,
+          "seam_near_step": 0.10098,
+          "seam_level_db": 25.1,
+          "duration_seconds": 1.5,
+          "sample_rate_hz": 48000,
+          "peak_dbfs": -1.5,
+          "rms_dbfs": -14.09,
+          "full_scale_samples": 0,
+          "first_sample": 0.0,
+          "last_sample": 0.0,
+          "share_of_energy_above_300hz": 0.997,
+          "side_to_mid_db": -2.71
+        },
+        "bed": {
+          "seam_step": 0.00223,
+          "seam_near_step": 0.00809,
+          "seam_level_db": -1.03,
+          "duration_seconds": 30.0,
+          "sample_rate_hz": 48000,
+          "peak_dbfs": -14.0,
+          "rms_dbfs": -25.65,
+          "full_scale_samples": 0,
+          "first_sample": 0.00024,
+          "last_sample": 0.00241,
+          "share_of_energy_above_300hz": 0.598,
+          "side_to_mid_db": -0.17
+        }
+      }
+    }
+  ]
+}
